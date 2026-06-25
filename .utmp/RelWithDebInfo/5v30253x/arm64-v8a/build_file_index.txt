@@ -1,0 +1,2 @@
+E:\Unity\6000.1.4f1\All_in_One\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\CMakeLists.txt
+E:\Unity\6000.1.4f1\All_in_One\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt
