@@ -226,12 +226,12 @@ This project is provided for educational, research, and portfolio purposes.
 
 # 👨‍💻 Author
 
-*Danyathra
-*Boomitha
-*Dharshini
-*Muralidharan
-*Lokesh
-*Meiyarasan
+Danyathra
+Boomitha
+Dharshini
+Muralidharan
+Lokesh
+Meiyarasan
 
 Unity XR Developer
 
